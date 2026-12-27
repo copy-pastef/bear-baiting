@@ -1,0 +1,6 @@
+{
+  "name": "BEAT SYNC",
+  "description": "Futuristic music visualizer studio with 8 real-time Web Audio API visualizations, local audio playlist with ID3 album art, and YouTube IFrame simulated sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
